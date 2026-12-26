@@ -20,7 +20,7 @@
 
 ## Add it to your site
 
-Start with the site's TensorPass site key, which [The site key](#the-site-key) covers. One command creates it, after you sign in to TensorPass in the browser it opens. The command needs [Node.js](https://nodejs.org), which brings `npx`. Without Node.js, create the same key on the page Your sites at https://plan.tensorpass.app/sites.
+Start by getting a TensorPass site key for your website (see [The site key](#the-site-key)). One command creates it, after you sign in to TensorPass in the browser it opens. The command needs [Node.js](https://nodejs.org), which brings `npx`. Without Node.js, create the same key on the page Your sites at https://plan.tensorpass.app/sites.
 
 ```bash
 npx @tensorpass/aiconnect site-key shop.example
